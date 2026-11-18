@@ -6,7 +6,7 @@ Downloads for WitNit apps. Every release is a [GitHub Release](https://github.co
 
 | App | Platform | Requires | Latest | Download |
 |---|---|---|---|---|
-| Ribbon: local-first bookmark manager | macOS | macOS 14 (Sonoma) or later | not yet published | |
+| Ribbon: local-first bookmark manager | macOS | macOS 14 (Sonoma) or later | 1.0 | [Ribbon-1.0-macos.dmg](https://github.com/gn-maker/witnit-apps/releases/download/ribbon/macos/v1.0/Ribbon-1.0-macos.dmg) ([notes](https://github.com/gn-maker/witnit-apps/releases/tag/ribbon/macos/v1.0)) |
 
 Each download links to a specific release. GitHub's "Latest release" marker is
 one per repository, so it can't point at the newest version of every app.
