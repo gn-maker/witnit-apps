@@ -1,14 +1,15 @@
 # WitNit apps
 
-Downloads for WitNit apps. Every release is a [GitHub Release](https://github.com/gn-maker/witnit-apps/releases) in this repository.
+Downloads for WitNit apps. Mac builds are [GitHub Releases](https://github.com/gn-maker/witnit-apps/releases) in this repository; Windows apps are in the Microsoft Store, and their row links to the Store page.
 
 ## Apps
 
 | App | Platform | Requires | Latest | Download |
 |---|---|---|---|---|
 | Ribbon: local-first bookmark manager | macOS | macOS 14 (Sonoma) or later | 1.0 | [Ribbon-1.0-macos.dmg](https://github.com/gn-maker/witnit-apps/releases/download/ribbon/macos/v1.0/Ribbon-1.0-macos.dmg) ([notes](https://github.com/gn-maker/witnit-apps/releases/tag/ribbon/macos/v1.0)) |
+| Bookmark Ribbon: local-first bookmark manager | Windows | Windows 10 (1809) or later | 1.0 | [Microsoft Store](https://apps.microsoft.com/detail/9P63GJKDT5VR?mode=direct) |
 
-Each download links to a specific release. GitHub's "Latest release" marker is
+Each Mac download links to a specific release. GitHub's "Latest release" marker is
 one per repository, so it can't point at the newest version of every app.
 
 ## How releases are named
