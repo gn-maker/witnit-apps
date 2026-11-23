@@ -1,6 +1,6 @@
-# WitNit apps
+# Witnit apps
 
-Downloads for WitNit apps. Mac builds are [GitHub Releases](https://github.com/gn-maker/witnit-apps/releases) in this repository; Windows apps are in the Microsoft Store, and their row links to the Store page.
+Downloads for Witnit apps. Mac builds are [GitHub Releases](https://github.com/gn-maker/witnit-apps/releases) in this repository; Windows apps are in the Microsoft Store, and their row links to the Store page.
 
 ## Apps
 
