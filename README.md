@@ -8,6 +8,7 @@ Downloads for Witnit apps. Mac builds are [GitHub Releases](https://github.com/g
 |---|---|---|---|---|
 | Ribbon: local-first bookmark manager | macOS | macOS 14 (Sonoma) or later | 1.0 | [Mac App Store](https://apps.apple.com/us/app/bookmark-ribbon/id6838040513?mt=12) or [Ribbon-1.0-macos.dmg](https://github.com/gn-maker/witnit-apps/releases/download/ribbon/macos/v1.0/Ribbon-1.0-macos.dmg) ([notes](https://github.com/gn-maker/witnit-apps/releases/tag/ribbon/macos/v1.0)) |
 | Bookmark Ribbon: local-first bookmark manager | Windows | Windows 10 (1809) or later | 1.0 | [Microsoft Store](https://apps.microsoft.com/detail/9P63GJKDT5VR?mode=direct) |
+| TreeMark: folder compare and sync | macOS | macOS 14.0 or later | 1.0 | [TreeMark-1.0-macos.dmg](https://github.com/gn-maker/witnit-apps/releases/download/treemark/macos/v1.0/TreeMark-1.0-macos.dmg) ([notes](https://github.com/gn-maker/witnit-apps/releases/tag/treemark/macos/v1.0)) |
 
 Each Mac download links to a specific release. GitHub's "Latest release" marker is
 one per repository, so it can't point at the newest version of every app.
